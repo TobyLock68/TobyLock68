@@ -4,7 +4,7 @@ I am a data-driven professional specializing in statistical analysis, machine le
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 *   **Languages:** Python, R, SQL
 *   **Environments & Tools:** RStudio, Jupyter Notebooks, Git/GitHub
@@ -24,7 +24,7 @@ Here are a few highlights of what you'll find in my repositories:
 
 ### Connect with Me
 
-*   💼 **LinkedIn:** [Toby Lock | linkedin](www.linkedin.com/in/toby-lock-4635b523b)
+*   💼 **LinkedIn:** [Toby Lock | linkedin](https://www.linkedin.com/in/toby-lock-4635b523b)
 *   📧 **Email:** [tobylock68@gmail.com](mailto:tobylock68@gmail.com)
 <!--
 **TobyLock68/TobyLock68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
