@@ -18,7 +18,7 @@ Here are a few highlights of what you'll find in my repositories:
 
 *   **Computer Vision & Deep Learning:** Implementations of **Convolutional Neural Networks (CNNs)** paired with advanced **Data Augmentation** techniques to improve model accuracy and robustness.
 *   **API Development & Manipulation:** Systems built for **API generation** alongside custom scripts for complex **dataset manipulations and metric tracking** via external APIs.
-*   **Automation & Analytics:** Fun, practical data projects like a custom **World Cup Sweepstake** generator and analyzer.
+*   **Automation & Analytics:** Fun, practical data projects like a custom **World Cup Sweepstake** generator and **Quiz generator** and an in-progress **Fossil identifcation app**.
 
 ---
 
